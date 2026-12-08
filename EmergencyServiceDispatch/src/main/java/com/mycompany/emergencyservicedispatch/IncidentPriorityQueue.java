@@ -46,7 +46,42 @@ public class IncidentPriorityQueue {
         }
 
         return 5;
+        
     }
+    
+    public Incident[] getSortedIncidents() {
+
+    // Create a copy of the current queue
+    Incident[] sorted = new Incident[size];
+
+    for (int i = 0; i < size; i++) {
+        sorted[i] = queue[i];
+    }
+
+    // SELECTION SORT
+    for (int i = 0; i < size - 1; i++) {
+
+        int minIndex = i;
+
+        // Find the incident with the highest priority
+        for (int j = i + 1; j < size; j++) {
+
+            if (getPriorityRank(sorted[j].getPriority())
+                    < getPriorityRank(sorted[minIndex].getPriority())) {
+
+                minIndex = j;
+            }
+        }
+
+        // Swap the incidents
+        Incident temp = sorted[i];
+        sorted[i] = sorted[minIndex];
+        sorted[minIndex] = temp;
+    }
+
+    return sorted;
+    }
+
 
     // Find the highest-priority pending incident
     public Incident getHighestPriorityPending() {
