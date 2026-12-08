@@ -1,23 +1,28 @@
-Emergency Service Dispatch System (ESDS)
+# Emergency Service Dispatch System (ESDS)
 
-Project Description
-The Emergency Service Dispatch System (ESDS) is a Java desktop application designed to register, organize, and manage emergency incidents.
+## Project Description
 
-The system allows users to register emergency reports, assign priority levels, search incidents using their Incident ID, and dispatch the highest-priority pending incident.
+The Emergency Service Dispatch System (ESDS) is a Java desktop application designed to register, organize, search, and manage emergency incidents.
+
+The system allows dispatchers to register emergency reports, assign priority levels, search incidents using their Incident ID, sort incident records based on priority, and dispatch the highest-priority pending incident.
+
+The application also includes a dispatcher login interface to provide basic access before entering the main system.
 
 This project demonstrates the application of Object-Oriented Programming (OOP) and Data Structures and Algorithms (DSA).
 
- Features
+## Features
 
-- Incident Registration – Register emergency incidents with reporter information, contact number, incident type, location, description, and priority.
-- Input Validation – Checks required fields and validates the information before registration.
-- Automatic Incident ID – Generates a unique ID for every registered incident.
-- Priority Assignment – Allows users to update the priority of a pending incident.
-- Highest-Priority Dispatching – Automatically selects and dispatches the pending incident with the highest priority.
-- Search by Incident ID – Finds incident records using Manual Linear Search.
-- Incident Records – Displays registered incidents and their current status.
+- **Dispatcher Login** – Provides a login interface before accessing the main system.
+- **Incident Registration** – Registers emergency incidents with reporter information, contact number, incident type, location, description, and priority.
+- **Input Validation** – Checks required fields and validates information before registration.
+- **Automatic Incident ID** – Generates a unique ID for every registered incident.
+- **Priority Assignment** – Allows the dispatcher to update the priority of a pending incident.
+- **Priority-Based Sorting** – Arranges incident records according to their priority levels using Selection Sort.
+- **Highest-Priority Dispatching** – Automatically selects and dispatches the pending incident with the highest priority.
+- **Search by Incident ID** – Finds incident records using Manual Linear Search.
+- **Incident Records** – Displays registered incidents and their current status.
 
-Incident Types
+## Incident Types
 
 The system supports three types of emergency incidents:
 
@@ -25,7 +30,7 @@ The system supports three types of emergency incidents:
 - Fire
 - Accident
 
-Priority Levels
+## Priority Levels
 
 The system follows this priority order:
 
@@ -34,56 +39,69 @@ The system follows this priority order:
 3. Medium
 4. Low
 
-Object-Oriented Programming (IT21)
+## Object-Oriented Programming (IT21)
 
 The project applies the following OOP concepts:
 
-- Encapsulation – Uses private fields to protect incident information.
-- Constructors – Initializes incident objects.
-- Getters and Setters – Provides controlled access to incident information.
-- Inheritance – Uses a parent class and child classes.
+- **Encapsulation** – Uses private fields to protect incident information.
+- **Constructors** – Initializes incident objects.
+- **Getters and Setters** – Provides controlled access to incident information.
+- **Inheritance** – Uses a parent class and child classes.
 
-Class Structure
+### Class Structure
 
-Parent Class:
+**Parent Class:**
 - `Incident`
 
-Child Classes:
+**Child Classes:**
 - `MedicalIncident`
 - `FireIncident`
 - `AccidentIncident`
 
 The child classes extend the `Incident` parent class and use `super()` to call its constructor.
 
-Data Structures and Algorithms (IT20)
+## Data Structures and Algorithms (IT20)
 
 The project implements the following:
 
-- Array-based Priority Queue – Stores and manages incidents according to their priority levels.
-- Manual Linear Search – Searches for an incident by checking stored records one by one using a loop.
-- Array Storage – Uses an array with a maximum capacity of 100 incidents.
-- Priority Comparison – Compares priority levels to identify the highest-priority pending incident.
+- **Array-Based Priority Queue** – Stores and manages incidents and identifies the highest-priority pending incident.
+- **Manual Linear Search** – Searches for an incident by checking stored records one by one using a loop.
+- **Selection Sort** – Arranges incident records based on their assigned priority levels.
+- **Array Storage** – Uses an array with a maximum capacity of 100 incidents.
+- **Priority Comparison** – Compares priority levels to identify the highest-priority pending incident.
 
-The main data structure and searching logic are manually implemented without using Java Collection classes.
+The main data structure and searching and sorting logic are manually implemented without using Java Collection classes.
 
-Technologies Used
+## System Flow
+
+1. The dispatcher opens the application.
+2. The Dispatcher Login screen appears.
+3. The dispatcher enters the required username and password.
+4. After successful login, the main Incident Management interface opens.
+5. The dispatcher can register incidents, assign priorities, search records, and dispatch the highest-priority pending incident.
+6. Incident records can be arranged according to their priority levels.
+
+## Technologies Used
 
 - Java
 - Java Swing (GUI)
 - Apache Maven
 - NetBeans IDE
 
-How to Run
+## How to Run
 
 1. Clone or download this repository.
 2. Open NetBeans IDE.
-3. Select File → Open Project.
+3. Select **File → Open Project**.
 4. Locate and open the `EmergencyServiceDispatch` project folder.
 5. Build and run the project.
+6. The Dispatcher Login screen will appear first.
+7. Enter the valid login credentials to access the main system.
 
-Project Information
-Project Title: Emergency Service Dispatch System
-Programming Language: Java
-Project Type: Java Desktop Application
-Courses: IT20 – Data Structures and Algorithms / IT21 – Object-Oriented Programming
-Academic Year: S.Y. 2026–2027
+## Project Information
+
+- **Project Title:** Emergency Service Dispatch System
+- **Programming Language:** Java
+- **Project Type:** Java Desktop Application
+- **Courses:** IT20 – Data Structures and Algorithms / IT21 – Object-Oriented Programming
+- **Academic Year:** S.Y. 2026–2027
